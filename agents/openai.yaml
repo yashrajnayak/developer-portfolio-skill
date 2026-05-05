@@ -1,0 +1,4 @@
+interface:
+  display_name: "Developer Portfolio Skill"
+  short_description: "Build portfolio sites from LinkedIn exports."
+  default_prompt: "Use $developer-portfolio-skill to build a GitHub Pages portfolio and profile README from my uploaded LinkedIn PDF export."
